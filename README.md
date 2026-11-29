@@ -14,12 +14,12 @@ x install jbang
 
 ## Code insight
 
-Total: **56,955** lines of code across **542** files in the top 5 languages.
+Total: **57,074** lines of code across **542** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 40,944 | 4,131 | 7,534 | 333 |
-| AsciiDoc | 9,251 | 294 | 4,117 | 109 |
+| Java | 41,062 | 4,149 | 7,558 | 333 |
+| AsciiDoc | 9,252 | 294 | 4,118 | 109 |
 | Json | 3,615 | 0 | 0 | 80 |
 | Sh | 651 | 350 | 162 | 12 |
 | Xml | 609 | 17 | 12 | 8 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,889 · **Forks**: 221 · **Open issues**: 1,034 · **Contributors**: 111
+- **Stars**: 1,888 · **Forks**: 222 · **Open issues**: 1,037 · **Contributors**: 112
 
 ## Totals (cumulative)
 
-- **Releases**: 249 · **Merged PRs**: 1085 · **Open PRs**: 57 · **Closed issues**: 686 · **Open issues**: 348 · **Commits**: 2434
+- **Releases**: 249 · **Merged PRs**: 1091 · **Open PRs**: 57 · **Closed issues**: 696 · **Open issues**: 341 · **Commits**: 2440
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 49 | 7 | 3 | 0 | 60 |
-| last60d | 2026-09-29 | 2 | 57 | 13 | 6 | 1 | 68 |
-| 90d | 2026-08-30 | 3 | 61 | 18 | 6 | 3 | 71 |
-| last180d | 2026-06-01 | 7 | 125 | 40 | 31 | 20 | 162 |
-| 360d | 2025-12-03 | 11 | 183 | 47 | 47 | 53 | 227 |
-| last720d | 2024-12-08 | 36 | 367 | 53 | 136 | 127 | 642 |
+| 30d | 2026-10-30 | 2 | 50 | 12 | 4 | 2 | 53 |
+| last60d | 2026-09-30 | 2 | 60 | 17 | 7 | 3 | 71 |
+| 90d | 2026-08-31 | 3 | 64 | 23 | 7 | 5 | 77 |
+| last180d | 2026-06-02 | 7 | 131 | 40 | 36 | 18 | 160 |
+| 360d | 2025-12-04 | 11 | 189 | 47 | 55 | 47 | 233 |
+| last720d | 2024-12-09 | 36 | 373 | 53 | 146 | 120 | 648 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for jbang lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:26:35Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:08:45Z._
