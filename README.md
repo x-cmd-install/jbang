@@ -14,11 +14,11 @@ x install jbang
 
 ## Code insight
 
-Total: **58,250** lines of code across **549** files in the top 5 languages.
+Total: **58,341** lines of code across **549** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 42,147 | 4,329 | 7,747 | 340 |
+| Java | 42,238 | 4,374 | 7,750 | 340 |
 | AsciiDoc | 9,342 | 294 | 4,157 | 109 |
 | Json | 3,615 | 0 | 0 | 80 |
 | Sh | 646 | 349 | 162 | 12 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.144.0` (2026-11-30)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-02
 - **Assets in release**: 53
 
 ## Popularity
 
-- **Stars**: 1,888 · **Forks**: 224 · **Open issues**: 1,042 · **Contributors**: 113
+- **Stars**: 1,888 · **Forks**: 226 · **Open issues**: 1,042 · **Contributors**: 114
 
 ## Totals (cumulative)
 
-- **Releases**: 250 · **Merged PRs**: 1108 · **Open PRs**: 53 · **Closed issues**: 703 · **Open issues**: 339 · **Commits**: 2458
+- **Releases**: 250 · **Merged PRs**: 1109 · **Open PRs**: 56 · **Closed issues**: 704 · **Open issues**: 338 · **Commits**: 2459
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 65 | 9 | 9 | 2 | 70 |
-| last60d | 2026-10-02 | 3 | 76 | 13 | 12 | 3 | 88 |
-| 90d | 2026-09-02 | 4 | 80 | 19 | 12 | 5 | 94 |
-| last180d | 2026-06-04 | 8 | 143 | 35 | 40 | 18 | 177 |
-| 360d | 2025-12-06 | 12 | 206 | 43 | 59 | 47 | 250 |
-| last720d | 2024-12-11 | 37 | 389 | 49 | 152 | 119 | 660 |
+| 30d | 2026-11-02 | 2 | 60 | 12 | 9 | 2 | 71 |
+| last60d | 2026-10-03 | 3 | 76 | 16 | 12 | 3 | 89 |
+| 90d | 2026-09-03 | 4 | 81 | 21 | 12 | 5 | 95 |
+| last180d | 2026-06-05 | 8 | 141 | 38 | 39 | 18 | 178 |
+| 360d | 2025-12-07 | 12 | 207 | 46 | 60 | 46 | 251 |
+| last720d | 2024-12-12 | 37 | 390 | 52 | 153 | 118 | 661 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for jbang lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:40:24Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:06:11Z._
