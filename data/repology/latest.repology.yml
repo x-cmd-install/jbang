@@ -2,9 +2,9 @@
   srcname: jbang
   binname: jbang
   visiblename: jbang
-  version: 0.141.0
-  origversion: 0.141.0-2
-  status: outdated
+  version: 0.144.0
+  origversion: 0.144.0-1
+  status: newest
   summary: Unleash the (scripting) power of Java
   maintainers:
     - mukel@aur
@@ -13,14 +13,14 @@
 - repo: chocolatey
   binname: jbang
   visiblename: JBang
-  version: 0.143.0
+  version: 0.144.0
   origversion: null
   status: newest
   summary: Unleash the power of Java. Use `jbang` to run single .java or .jar file with automatic dependency fetching and immediate compilation and execution.
 - repo: homebrew
   srcname: jbang
   visiblename: jbang
-  version: 0.143.0
+  version: 0.144.0
   origversion: null
   status: newest
   summary: Tool to create, edit and run self-contained source-only Java programs
@@ -79,6 +79,17 @@
     - moaxcp@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: jbang
+  visiblename: jbang
+  version: 0.141.0
+  origversion: null
+  status: outdated
+  summary: Run java as scripts anywhere
+  maintainers:
+    - moaxcp@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: jbang
   visiblename: jbang
@@ -94,7 +105,7 @@
   subrepo: main
   binname: jbang
   visiblename: jbang
-  version: 0.143.0
+  version: 0.144.0
   origversion: null
   status: newest
   licenses:
