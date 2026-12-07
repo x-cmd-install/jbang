@@ -14,14 +14,14 @@ x install jbang
 
 ## Code insight
 
-Total: **58,601** lines of code across **550** files in the top 5 languages.
+Total: **58,904** lines of code across **552** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 42,501 | 4,420 | 7,805 | 341 |
-| AsciiDoc | 9,351 | 296 | 4,163 | 109 |
+| Java | 42,757 | 4,461 | 7,846 | 343 |
+| AsciiDoc | 9,393 | 297 | 4,171 | 109 |
 | Json | 3,603 | 0 | 0 | 80 |
-| Sh | 646 | 349 | 162 | 12 |
+| Sh | 643 | 349 | 162 | 12 |
 | Xml | 609 | 17 | 12 | 8 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `early-access` (2026-11-30)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-06
 - **Assets in release**: 53
 
 ## Popularity
 
-- **Stars**: 1,889 · **Forks**: 229 · **Open issues**: 1,052 · **Contributors**: 117
+- **Stars**: 1,889 · **Forks**: 231 · **Open issues**: 1,053 · **Contributors**: 119
 
 ## Totals (cumulative)
 
-- **Releases**: 250 · **Merged PRs**: 1114 · **Open PRs**: 78 · **Closed issues**: 823 · **Open issues**: 229 · **Commits**: 2464
+- **Releases**: 250 · **Merged PRs**: 1143 · **Open PRs**: 72 · **Closed issues**: 831 · **Open issues**: 222 · **Commits**: 2493
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 60 | 34 | 14 | 7 | 0 |
-| last60d | 2026-10-07 | 3 | 79 | 38 | 16 | 7 | 0 |
-| 90d | 2026-09-07 | 4 | 86 | 43 | 17 | 10 | 0 |
-| last180d | 2026-06-09 | 8 | 142 | 59 | 45 | 21 | 0 |
-| 360d | 2025-12-11 | 12 | 210 | 68 | 75 | 39 | 0 |
-| last720d | 2024-12-16 | 37 | 395 | 74 | 187 | 94 | 666 |
+| 30d | 2026-11-07 | 2 | 87 | 32 | 14 | 8 | 104 |
+| last60d | 2026-10-08 | 3 | 106 | 35 | 16 | 8 | 122 |
+| 90d | 2026-09-08 | 4 | 114 | 40 | 17 | 11 | 129 |
+| last180d | 2026-06-10 | 8 | 169 | 54 | 46 | 21 | 202 |
+| 360d | 2025-12-12 | 12 | 238 | 62 | 77 | 38 | 283 |
+| last720d | 2024-12-17 | 36 | 424 | 68 | 191 | 90 | 695 |
 
 ## Release assets
 
@@ -123,6 +123,15 @@ Lowest-scoring checks:
 | [version.txt.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/version.txt.asc) | 216 B | `other` |
 | [version.txt.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/version.txt.sha256) | 64 B | `other` |
 
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/jbang). **4** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.144.0` | ✅ latest |
+| Nix unstable | `0.141.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for jbang lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jbang` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -132,4 +141,4 @@ Install metadata for jbang lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:26:45Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:28:47Z._
