@@ -14,15 +14,15 @@ x install jbang
 
 ## 代码洞察
 
-合计: **58,904** 行代码（覆盖前 5 种语言、共 **552** 个文件）。
+合计: **59,935** 行代码（覆盖前 5 种语言、共 **549** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Java | 42,757 | 4,461 | 7,846 | 343 |
-| AsciiDoc | 9,393 | 297 | 4,171 | 109 |
+| Java | 42,795 | 4,462 | 7,854 | 343 |
+| AsciiDoc | 9,402 | 297 | 4,172 | 109 |
 | Json | 3,603 | 0 | 0 | 80 |
+| Svg | 987 | 0 | 0 | 5 |
 | Sh | 643 | 349 | 162 | 12 |
-| Xml | 609 | 17 | 12 | 8 |
 
 ## OpenSSF Scorecard 评分
 
@@ -42,95 +42,92 @@ x install jbang
 
 ## 发布
 
-- **最新版本**: `early-access` (2026-11-30)
-- **最近提交**: 2026-12-06
-- **Release 含资产**: 53 个
+- **最新版本**: `early-access` (2026-12-07)
+- **最近提交**: 2026-12-08
+- **Release 含资产**: 59 个
 
 ## 流行度
 
-- **Star**: 1,889 · **Fork**: 231 · **开放 issue**: 1,053 · **贡献者**: 119
+- **Star**: 1,889 · **Fork**: 235 · **开放 issue**: 1,054 · **贡献者**: 119
 
 ## 累计统计
 
-- **发布数**: 250 · **已合并 PR**: 1143 · **开放 PR**: 72 · **已关闭 issue**: 831 · **开放 issue**: 222 · **提交数**: 2493
+- **发布数**: 251 · **已合并 PR**: 1146 · **开放 PR**: 96 · **已关闭 issue**: 832 · **开放 issue**: 222 · **提交数**: 2497
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 2 | 87 | 32 | 14 | 8 | 104 |
-| last60d | 2026-10-08 | 3 | 106 | 35 | 16 | 8 | 122 |
-| 90d | 2026-09-08 | 4 | 114 | 40 | 17 | 11 | 129 |
-| last180d | 2026-06-10 | 8 | 169 | 54 | 46 | 21 | 202 |
-| 360d | 2025-12-12 | 12 | 238 | 62 | 77 | 38 | 283 |
-| last720d | 2024-12-17 | 36 | 424 | 68 | 191 | 90 | 695 |
+| 30d | 2026-11-08 | 3 | 90 | 56 | 14 | 9 | 107 |
+| last60d | 2026-10-09 | 4 | 109 | 59 | 16 | 9 | 125 |
+| 90d | 2026-09-09 | 5 | 116 | 64 | 17 | 12 | 132 |
+| last180d | 2026-06-11 | 9 | 172 | 78 | 46 | 22 | 205 |
+| 360d | 2025-12-13 | 13 | 241 | 86 | 75 | 38 | 286 |
+| last720d | 2024-12-18 | 37 | 426 | 91 | 190 | 91 | 699 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums_sha256.txt](https://github.com/jbangdev/jbang/releases/download/v0.144.0/checksums_sha256.txt) | 1.6 KiB | `other` |
-| [checksums_sha256.txt.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/checksums_sha256.txt.asc) | 216 B | `other` |
-| [jbang-0.144.0-linux-x64.tar](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-linux-x64.tar) | 99.0 MiB | `other` |
-| [jbang-0.144.0-linux-x64.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-linux-x64.tar.asc) | 216 B | `other` |
-| [jbang-0.144.0-linux-x64.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-linux-x64.tar.sha256) | 64 B | `other` |
-| [jbang-0.144.0-linux-x64.zip](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-linux-x64.zip) | 42.5 MiB | `other` |
-| [jbang-0.144.0-linux-x64.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-linux-x64.zip.asc) | 216 B | `other` |
-| [jbang-0.144.0-linux-x64.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-linux-x64.zip.sha256) | 64 B | `other` |
-| [jbang-0.144.0-mac-aarch64.tar](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-mac-aarch64.tar) | 82.4 MiB | `other` |
-| [jbang-0.144.0-mac-aarch64.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-mac-aarch64.tar.asc) | 216 B | `other` |
-| [jbang-0.144.0-mac-aarch64.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-mac-aarch64.tar.sha256) | 64 B | `other` |
-| [jbang-0.144.0-mac-aarch64.zip](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-mac-aarch64.zip) | 38.0 MiB | `other` |
-| [jbang-0.144.0-mac-aarch64.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-mac-aarch64.zip.asc) | 216 B | `other` |
-| [jbang-0.144.0-mac-aarch64.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-mac-aarch64.zip.sha256) | 64 B | `other` |
-| [jbang-0.144.0-windows-x64.tar](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-windows-x64.tar) | 85.4 MiB | `native/win/x64` |
-| [jbang-0.144.0-windows-x64.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-windows-x64.tar.asc) | 216 B | `native/win/x64` |
-| [jbang-0.144.0-windows-x64.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-windows-x64.tar.sha256) | 64 B | `native/win/x64` |
-| [jbang-0.144.0-windows-x64.zip](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-windows-x64.zip) | 38.3 MiB | `native/win/x64` |
-| [jbang-0.144.0-windows-x64.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-windows-x64.zip.asc) | 216 B | `native/win/x64` |
-| [jbang-0.144.0-windows-x64.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0-windows-x64.zip.sha256) | 64 B | `native/win/x64` |
-| [jbang-0.144.0.tar](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0.tar) | 15.4 MiB | `other` |
-| [jbang-0.144.0.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0.tar.asc) | 216 B | `other` |
-| [jbang-0.144.0.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0.tar.sha256) | 64 B | `other` |
-| [jbang-0.144.0.zip](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0.zip) | 13.9 MiB | `other` |
-| [jbang-0.144.0.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0.zip.asc) | 216 B | `other` |
-| [jbang-0.144.0.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-0.144.0.zip.sha256) | 64 B | `other` |
-| [jbang-linux-x64.tar](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-linux-x64.tar) | 99.0 MiB | `other` |
-| [jbang-linux-x64.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-linux-x64.tar.asc) | 216 B | `other` |
-| [jbang-linux-x64.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-linux-x64.tar.sha256) | 64 B | `other` |
-| [jbang-linux-x64.zip](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-linux-x64.zip) | 42.5 MiB | `other` |
-| [jbang-linux-x64.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-linux-x64.zip.asc) | 216 B | `other` |
-| [jbang-linux-x64.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-linux-x64.zip.sha256) | 64 B | `other` |
-| [jbang-mac-aarch64.tar](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-mac-aarch64.tar) | 82.4 MiB | `other` |
-| [jbang-mac-aarch64.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-mac-aarch64.tar.asc) | 216 B | `other` |
-| [jbang-mac-aarch64.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-mac-aarch64.tar.sha256) | 64 B | `other` |
-| [jbang-mac-aarch64.zip](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-mac-aarch64.zip) | 38.0 MiB | `other` |
-| [jbang-mac-aarch64.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-mac-aarch64.zip.asc) | 216 B | `other` |
-| [jbang-mac-aarch64.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-mac-aarch64.zip.sha256) | 64 B | `other` |
-| [jbang-windows-x64.tar](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-windows-x64.tar) | 85.4 MiB | `native/win/x64` |
-| [jbang-windows-x64.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-windows-x64.tar.asc) | 216 B | `native/win/x64` |
-| [jbang-windows-x64.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-windows-x64.tar.sha256) | 64 B | `native/win/x64` |
-| [jbang-windows-x64.zip](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-windows-x64.zip) | 38.3 MiB | `native/win/x64` |
-| [jbang-windows-x64.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-windows-x64.zip.asc) | 216 B | `native/win/x64` |
-| [jbang-windows-x64.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang-windows-x64.zip.sha256) | 64 B | `native/win/x64` |
-| [jbang.tar](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang.tar) | 15.4 MiB | `other` |
-| [jbang.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang.tar.asc) | 216 B | `other` |
-| [jbang.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang.tar.sha256) | 64 B | `other` |
-| [jbang.zip](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang.zip) | 13.9 MiB | `other` |
-| [jbang.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang.zip.asc) | 216 B | `other` |
-| [jbang.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/jbang.zip.sha256) | 64 B | `other` |
-| [version.txt](https://github.com/jbangdev/jbang/releases/download/v0.144.0/version.txt) | 7 B | `other` |
-| [version.txt.asc](https://github.com/jbangdev/jbang/releases/download/v0.144.0/version.txt.asc) | 216 B | `other` |
-| [version.txt.sha256](https://github.com/jbangdev/jbang/releases/download/v0.144.0/version.txt.sha256) | 64 B | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/jbang) 上共有 **11** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**7** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.144.0` | ✅ latest |
-| Nix unstable | `0.141.0` | ⚠️ outdated |
+| [checksums_sha256.txt](https://github.com/jbangdev/jbang/releases/download/v0.145.0/checksums_sha256.txt) | 1.8 KiB | `other` |
+| [checksums_sha256.txt.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/checksums_sha256.txt.asc) | 216 B | `other` |
+| [jbang](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang) | 11.4 KiB | `other` |
+| [jbang-0.145.0-linux-x64.tar](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-linux-x64.tar) | 97.9 MiB | `other` |
+| [jbang-0.145.0-linux-x64.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-linux-x64.tar.asc) | 216 B | `other` |
+| [jbang-0.145.0-linux-x64.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-linux-x64.tar.sha256) | 64 B | `other` |
+| [jbang-0.145.0-linux-x64.zip](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-linux-x64.zip) | 42.3 MiB | `other` |
+| [jbang-0.145.0-linux-x64.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-linux-x64.zip.asc) | 216 B | `other` |
+| [jbang-0.145.0-linux-x64.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-linux-x64.zip.sha256) | 64 B | `other` |
+| [jbang-0.145.0-mac-aarch64.tar](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-mac-aarch64.tar) | 82.0 MiB | `other` |
+| [jbang-0.145.0-mac-aarch64.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-mac-aarch64.tar.asc) | 216 B | `other` |
+| [jbang-0.145.0-mac-aarch64.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-mac-aarch64.tar.sha256) | 64 B | `other` |
+| [jbang-0.145.0-mac-aarch64.zip](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-mac-aarch64.zip) | 37.9 MiB | `other` |
+| [jbang-0.145.0-mac-aarch64.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-mac-aarch64.zip.asc) | 216 B | `other` |
+| [jbang-0.145.0-mac-aarch64.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-mac-aarch64.zip.sha256) | 64 B | `other` |
+| [jbang-0.145.0-windows-x64.tar](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-windows-x64.tar) | 84.9 MiB | `native/win/x64` |
+| [jbang-0.145.0-windows-x64.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-windows-x64.tar.asc) | 216 B | `native/win/x64` |
+| [jbang-0.145.0-windows-x64.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-windows-x64.tar.sha256) | 64 B | `native/win/x64` |
+| [jbang-0.145.0-windows-x64.zip](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-windows-x64.zip) | 38.2 MiB | `native/win/x64` |
+| [jbang-0.145.0-windows-x64.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-windows-x64.zip.asc) | 216 B | `native/win/x64` |
+| [jbang-0.145.0-windows-x64.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-windows-x64.zip.sha256) | 64 B | `native/win/x64` |
+| [jbang-0.145.0.tar](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0.tar) | 15.4 MiB | `other` |
+| [jbang-0.145.0.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0.tar.asc) | 216 B | `other` |
+| [jbang-0.145.0.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0.tar.sha256) | 64 B | `other` |
+| [jbang-0.145.0.zip](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0.zip) | 13.9 MiB | `other` |
+| [jbang-0.145.0.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0.zip.asc) | 216 B | `other` |
+| [jbang-0.145.0.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0.zip.sha256) | 64 B | `other` |
+| [jbang-linux-x64.tar](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-linux-x64.tar) | 97.9 MiB | `other` |
+| [jbang-linux-x64.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-linux-x64.tar.asc) | 216 B | `other` |
+| [jbang-linux-x64.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-linux-x64.tar.sha256) | 64 B | `other` |
+| [jbang-linux-x64.zip](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-linux-x64.zip) | 42.3 MiB | `other` |
+| [jbang-linux-x64.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-linux-x64.zip.asc) | 216 B | `other` |
+| [jbang-linux-x64.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-linux-x64.zip.sha256) | 64 B | `other` |
+| [jbang-mac-aarch64.tar](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-mac-aarch64.tar) | 82.0 MiB | `other` |
+| [jbang-mac-aarch64.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-mac-aarch64.tar.asc) | 216 B | `other` |
+| [jbang-mac-aarch64.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-mac-aarch64.tar.sha256) | 64 B | `other` |
+| [jbang-mac-aarch64.zip](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-mac-aarch64.zip) | 37.9 MiB | `other` |
+| [jbang-mac-aarch64.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-mac-aarch64.zip.asc) | 216 B | `other` |
+| [jbang-mac-aarch64.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-mac-aarch64.zip.sha256) | 64 B | `other` |
+| [jbang-windows-x64.tar](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-windows-x64.tar) | 84.9 MiB | `native/win/x64` |
+| [jbang-windows-x64.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-windows-x64.tar.asc) | 216 B | `native/win/x64` |
+| [jbang-windows-x64.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-windows-x64.tar.sha256) | 64 B | `native/win/x64` |
+| [jbang-windows-x64.zip](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-windows-x64.zip) | 38.2 MiB | `native/win/x64` |
+| [jbang-windows-x64.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-windows-x64.zip.asc) | 216 B | `native/win/x64` |
+| [jbang-windows-x64.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-windows-x64.zip.sha256) | 64 B | `native/win/x64` |
+| [jbang.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang.asc) | 216 B | `other` |
+| [jbang.ps1](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang.ps1) | 12.7 KiB | `other` |
+| [jbang.ps1.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang.ps1.asc) | 216 B | `other` |
+| [jbang.ps1.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang.ps1.sha256) | 64 B | `other` |
+| [jbang.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang.sha256) | 64 B | `other` |
+| [jbang.tar](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang.tar) | 15.4 MiB | `other` |
+| [jbang.tar.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang.tar.asc) | 216 B | `other` |
+| [jbang.tar.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang.tar.sha256) | 64 B | `other` |
+| [jbang.zip](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang.zip) | 13.9 MiB | `other` |
+| [jbang.zip.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang.zip.asc) | 216 B | `other` |
+| [jbang.zip.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang.zip.sha256) | 64 B | `other` |
+| [version.txt](https://github.com/jbangdev/jbang/releases/download/v0.145.0/version.txt) | 7 B | `other` |
+| [version.txt.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/version.txt.asc) | 216 B | `other` |
+| [version.txt.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/version.txt.sha256) | 64 B | `other` |
 
 ## 改进这些数据
 
@@ -141,4 +138,4 @@ jbang 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261207.yml` · 2026-12-07T09:28:49Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:46:09Z._
