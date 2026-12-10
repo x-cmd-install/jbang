@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1810,
       "digest": "sha256:a91df96e8309d845bdbb75b6b8c2d97c8722e2359bb2e4478aacdf7f3df6555b",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-07T19:38:17Z",
       "updated_at": "2026-12-07T19:38:17Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/checksums_sha256.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 11630,
       "digest": "sha256:23b792e4742c72372403801de0b43c6cf7022ea4e9ae52a81e0989c624c51360",
-      "download_count": 7099,
+      "download_count": 13430,
       "created_at": "2026-12-07T19:38:18Z",
       "updated_at": "2026-12-07T19:38:19Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 102705152,
       "digest": "sha256:e0fbb242a56612fc19d8d2cd4e488ab227b3a916da847fd5fcecabe9a80b88e1",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-07T19:38:19Z",
       "updated_at": "2026-12-07T19:38:22Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-linux-x64.tar"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 44375319,
       "digest": "sha256:8e6a9b6c74e7483e46fb85338e1e6f8fe7129b3e300316b323454b780d628e13",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-07T19:38:24Z",
       "updated_at": "2026-12-07T19:38:26Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-linux-x64.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 39728876,
       "digest": "sha256:f30a27a034925115e754ca93add86cb62ca79b67f018551f529df542927f409f",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-07T19:38:32Z",
       "updated_at": "2026-12-07T19:38:34Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-mac-aarch64.zip"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 40021111,
       "digest": "sha256:271dca8eea82d20a681aea059470843adb439f2859c05a33df2ed9ca73f9fd22",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-07T19:38:40Z",
       "updated_at": "2026-12-07T19:38:42Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0-windows-x64.zip"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 16194560,
       "digest": "sha256:0675d9a45b3848eeb56deaba6e762fd51ea23c1c3f3e84e68f7b429a55f2ad0b",
-      "download_count": 59,
+      "download_count": 81,
       "created_at": "2026-12-07T19:38:43Z",
       "updated_at": "2026-12-07T19:38:44Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0.tar"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:ba673c37a1259446a8a9dabc8480d275c26faf1a3cd81f80cf207c9e4291f561",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-07T19:38:45Z",
       "updated_at": "2026-12-07T19:38:45Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0.tar.sha256"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 14613749,
       "digest": "sha256:c3f279d43b9054c8a64d56b1fb64ddc68aced6c0b3989a1c2ae9792f617a3557",
-      "download_count": 1148,
+      "download_count": 1899,
       "created_at": "2026-12-07T19:38:46Z",
       "updated_at": "2026-12-07T19:38:47Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0.zip"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:fda7ab0f248a8e264e7d932000061353f193ac2b017a13641906c3a4f6673af2",
-      "download_count": 32,
+      "download_count": 36,
       "created_at": "2026-12-07T19:38:47Z",
       "updated_at": "2026-12-07T19:38:48Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-0.145.0.zip.sha256"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 102705152,
       "digest": "sha256:7f5881ead84dcb9f82a0271e366f60fc807a19668cb89be8b3a7ca5e15f09b82",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-07T19:38:48Z",
       "updated_at": "2026-12-07T19:38:52Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-linux-x64.tar"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 44375191,
       "digest": "sha256:62a2468ae1662b8c52636fcd9c206e4ab37e62df404c8f4cf96f82fec860fa56",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-07T19:38:53Z",
       "updated_at": "2026-12-07T19:38:55Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-linux-x64.zip"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 39728748,
       "digest": "sha256:def13eeb0171b195dfc1d2da8cb8f06d3c6758a61d77e6d32bf7206e59bcdd4a",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-07T19:39:01Z",
       "updated_at": "2026-12-07T19:39:03Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-mac-aarch64.zip"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 40020983,
       "digest": "sha256:cbd77ddd58045ebd71a2b7ad8b49288c2f3f865de3f8cee0e73e58ea98abff35",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-07T19:39:09Z",
       "updated_at": "2026-12-07T19:39:10Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang-windows-x64.zip"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 13054,
       "digest": "sha256:255ddb2cd912b84f63b1b54569d258937c96896796659f3eb0620d8395b00e52",
-      "download_count": 204,
+      "download_count": 300,
       "created_at": "2026-12-07T19:39:12Z",
       "updated_at": "2026-12-07T19:39:13Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang.ps1"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 16194560,
       "digest": "sha256:053636a7b315e8a78b24d387299260de1ecbb0ad40d4d64598dd733a8ec974a4",
-      "download_count": 6074,
+      "download_count": 11486,
       "created_at": "2026-12-07T19:39:15Z",
       "updated_at": "2026-12-07T19:39:16Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang.tar"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 14613637,
       "digest": "sha256:22d0e4060d2838e2e235cbe134ff7aab43aebf59288c175684ce2a14a4578d3b",
-      "download_count": 567,
+      "download_count": 1085,
       "created_at": "2026-12-07T19:39:17Z",
       "updated_at": "2026-12-07T19:39:18Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/jbang.zip"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 7,
       "digest": "sha256:600e7465057d457ff6bc81d82d1b2f1ecfc738421de8ac6c0ede05675df78aac",
-      "download_count": 10238,
+      "download_count": 16955,
       "created_at": "2026-12-07T19:39:19Z",
       "updated_at": "2026-12-07T19:39:20Z",
       "browser_download_url": "https://github.com/jbangdev/jbang/releases/download/v0.145.0/version.txt"
