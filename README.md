@@ -14,12 +14,12 @@ x install jbang
 
 ## Code insight
 
-Total: **61,787** lines of code across **555** files in the top 5 languages.
+Total: **61,825** lines of code across **555** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 44,468 | 4,823 | 8,102 | 349 |
-| AsciiDoc | 9,561 | 297 | 4,359 | 109 |
+| Java | 44,501 | 4,834 | 8,105 | 349 |
+| AsciiDoc | 9,566 | 299 | 4,362 | 109 |
 | Json | 3,603 | 0 | 0 | 80 |
 | Svg | 987 | 0 | 0 | 5 |
 | Sh | 641 | 349 | 160 | 12 |
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 251 · **Merged PRs**: 1178 · **Open PRs**: 79 · **Closed issues**: 851 · **Open issues**: 215 · **Commits**: 2529
+- **Releases**: 251 · **Merged PRs**: 1179 · **Open PRs**: 80 · **Closed issues**: 853 · **Open issues**: 213 · **Commits**: 2530
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 3 | 122 | 41 | 26 | 9 | 139 |
-| last60d | 2026-10-13 | 4 | 141 | 42 | 27 | 9 | 157 |
-| 90d | 2026-09-13 | 5 | 148 | 49 | 29 | 12 | 164 |
-| last180d | 2026-06-15 | 9 | 198 | 61 | 58 | 20 | 237 |
-| 360d | 2025-12-17 | 12 | 273 | 69 | 89 | 35 | 318 |
-| last720d | 2024-12-22 | 37 | 458 | 74 | 206 | 87 | 731 |
+| 30d | 2026-11-13 | 3 | 123 | 42 | 25 | 9 | 135 |
+| last60d | 2026-10-14 | 4 | 142 | 42 | 27 | 9 | 157 |
+| 90d | 2026-09-14 | 5 | 149 | 50 | 29 | 12 | 165 |
+| last180d | 2026-06-16 | 9 | 199 | 62 | 58 | 20 | 224 |
+| 360d | 2025-12-18 | 12 | 274 | 70 | 89 | 35 | 319 |
+| last720d | 2024-12-23 | 37 | 459 | 75 | 207 | 86 | 732 |
 
 ## Release assets
 
@@ -138,4 +138,4 @@ Install metadata for jbang lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:28:11Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:31:27Z._
