@@ -14,11 +14,11 @@ x install jbang
 
 ## Code insight
 
-Total: **61,825** lines of code across **555** files in the top 5 languages.
+Total: **61,885** lines of code across **556** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 44,501 | 4,834 | 8,105 | 349 |
+| Java | 44,560 | 4,841 | 8,123 | 350 |
 | AsciiDoc | 9,566 | 299 | 4,362 | 109 |
 | Json | 3,603 | 0 | 0 | 80 |
 | Svg | 987 | 0 | 0 | 5 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `early-access` (2026-12-07)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-16
 - **Assets in release**: 59
 
 ## Popularity
 
-- **Stars**: 1,889 · **Forks**: 241 · **Open issues**: 1,067 · **Contributors**: 128
+- **Stars**: 1,889 · **Forks**: 242 · **Open issues**: 1,068 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 251 · **Merged PRs**: 1179 · **Open PRs**: 84 · **Closed issues**: 853 · **Open issues**: 214 · **Commits**: 2530
+- **Releases**: 251 · **Merged PRs**: 1183 · **Open PRs**: 82 · **Closed issues**: 854 · **Open issues**: 214 · **Commits**: 2534
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 3 | 120 | 46 | 24 | 10 | 135 |
-| last60d | 2026-10-16 | 4 | 141 | 46 | 27 | 10 | 157 |
-| 90d | 2026-09-16 | 5 | 149 | 54 | 29 | 12 | 165 |
-| last180d | 2026-06-18 | 9 | 195 | 66 | 57 | 21 | 224 |
-| 360d | 2025-12-20 | 12 | 273 | 74 | 87 | 35 | 319 |
-| last720d | 2024-12-25 | 37 | 459 | 79 | 207 | 87 | 732 |
+| 30d | 2026-11-16 | 3 | 121 | 46 | 25 | 10 | 139 |
+| last60d | 2026-10-17 | 4 | 142 | 46 | 28 | 10 | 161 |
+| 90d | 2026-09-17 | 5 | 152 | 54 | 30 | 12 | 169 |
+| last180d | 2026-06-19 | 9 | 198 | 65 | 58 | 21 | 228 |
+| 360d | 2025-12-21 | 12 | 277 | 73 | 88 | 35 | 323 |
+| last720d | 2024-12-26 | 37 | 463 | 78 | 208 | 87 | 736 |
 
 ## Release assets
 
@@ -138,4 +138,4 @@ Install metadata for jbang lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:14:08Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:07:00Z._
