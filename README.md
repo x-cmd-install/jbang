@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,891 · **Forks**: 248 · **Open issues**: 1,073 · **Contributors**: 128
+- **Stars**: 1,892 · **Forks**: 249 · **Open issues**: 1,073 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 251 · **Merged PRs**: 1201 · **Open PRs**: 79 · **Closed issues**: 861 · **Open issues**: 212 · **Commits**: 2552
+- **Releases**: 251 · **Merged PRs**: 1201 · **Open PRs**: 81 · **Closed issues**: 861 · **Open issues**: 212 · **Commits**: 2552
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 3 | 115 | 44 | 30 | 9 | 128 |
-| last60d | 2026-10-26 | 4 | 157 | 46 | 33 | 9 | 176 |
-| 90d | 2026-09-26 | 4 | 166 | 50 | 36 | 10 | 184 |
-| last180d | 2026-06-28 | 7 | 203 | 64 | 55 | 18 | 240 |
-| 360d | 2025-12-30 | 12 | 295 | 71 | 94 | 31 | 341 |
-| last720d | 2025-01-04 | 37 | 476 | 75 | 215 | 83 | 752 |
+| 30d | 2026-11-26 | 3 | 115 | 46 | 30 | 9 | 128 |
+| last60d | 2026-10-27 | 4 | 157 | 48 | 33 | 9 | 176 |
+| 90d | 2026-09-27 | 4 | 166 | 52 | 36 | 10 | 184 |
+| last180d | 2026-06-29 | 7 | 203 | 66 | 54 | 18 | 240 |
+| 360d | 2025-12-31 | 12 | 295 | 73 | 94 | 31 | 341 |
+| last720d | 2025-01-05 | 37 | 476 | 77 | 214 | 83 | 751 |
 
 ## Release assets
 
@@ -138,4 +138,4 @@ Install metadata for jbang lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:23:36Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:56:20Z._
