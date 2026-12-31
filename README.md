@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 3 | 86 | 47 | 23 | 8 | 92 |
-| last60d | 2026-10-31 | 3 | 155 | 51 | 33 | 9 | 166 |
-| 90d | 2026-10-01 | 4 | 165 | 55 | 36 | 10 | 181 |
-| last180d | 2026-07-03 | 7 | 201 | 68 | 49 | 18 | 228 |
-| 360d | 2026-01-04 | 12 | 294 | 76 | 94 | 31 | 341 |
-| last720d | 2025-01-09 | 37 | 474 | 80 | 213 | 83 | 750 |
+| 30d | 2026-12-01 | 2 | 84 | 47 | 23 | 8 | 92 |
+| last60d | 2026-11-01 | 3 | 154 | 51 | 33 | 9 | 166 |
+| 90d | 2026-10-02 | 4 | 165 | 54 | 36 | 10 | 181 |
+| last180d | 2026-07-04 | 7 | 199 | 68 | 48 | 18 | 228 |
+| 360d | 2026-01-05 | 12 | 294 | 76 | 94 | 31 | 341 |
+| last720d | 2025-01-10 | 37 | 472 | 80 | 213 | 82 | 750 |
 
 ## Release assets
 
@@ -138,4 +138,4 @@ Install metadata for jbang lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:34:34Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:40:19Z._
