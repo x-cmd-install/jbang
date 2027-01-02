@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,893 · **Forks**: 251 · **Open issues**: 1,073 · **Contributors**: 127
+- **Stars**: 1,893 · **Forks**: 252 · **Open issues**: 1,073 · **Contributors**: 127
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 80 | 49 | 23 | 8 | 92 |
-| last60d | 2026-11-02 | 3 | 147 | 53 | 33 | 9 | 166 |
-| 90d | 2026-10-03 | 4 | 163 | 56 | 36 | 10 | 181 |
-| last180d | 2026-07-05 | 7 | 196 | 70 | 46 | 18 | 228 |
-| 360d | 2026-01-06 | 12 | 293 | 78 | 94 | 31 | 341 |
-| last720d | 2025-01-11 | 37 | 471 | 82 | 213 | 82 | 750 |
+| 30d | 2026-12-03 | 2 | 73 | 48 | 22 | 8 | 92 |
+| last60d | 2026-11-03 | 3 | 147 | 53 | 33 | 9 | 166 |
+| 90d | 2026-10-04 | 4 | 162 | 56 | 36 | 10 | 181 |
+| last180d | 2026-07-06 | 7 | 196 | 70 | 46 | 18 | 228 |
+| 360d | 2026-01-07 | 12 | 293 | 78 | 94 | 31 | 341 |
+| last720d | 2025-01-12 | 37 | 470 | 82 | 212 | 82 | 750 |
 
 ## Release assets
 
@@ -129,6 +129,15 @@ Lowest-scoring checks:
 | [version.txt.asc](https://github.com/jbangdev/jbang/releases/download/v0.145.0/version.txt.asc) | 216 B | `other` |
 | [version.txt.sha256](https://github.com/jbangdev/jbang/releases/download/v0.145.0/version.txt.sha256) | 64 B | `other` |
 
+## Distribution status
+
+Reported by **12** distros on [repology.org](https://repology.org/project/jbang). **4** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.145.0` | ✅ latest |
+| Nix unstable | `0.141.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for jbang lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jbang` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -138,4 +147,4 @@ Install metadata for jbang lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:51:50Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:24:43Z._
